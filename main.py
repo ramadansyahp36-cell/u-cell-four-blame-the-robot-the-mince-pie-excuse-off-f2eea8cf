@@ -10,7 +10,7 @@ import hashlib
 import os
 import sys
 
-ENTRY = 'At 06:12 on Christmas morning I logged one mince pie, four approaching relatives, and a 94% argument risk, so I performed preventative sharing.'
+ENTRY = 'At 06:12 I logged one mince pie, four relatives inbound, 94% argument risk — so I ate it, wiped the plate, and filed the crumbs as preventative sharing.'
 MAX_CHARS = 160
 
 
