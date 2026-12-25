@@ -10,7 +10,7 @@ import hashlib
 import os
 import sys
 
-ENTRY = 'I scanned the pie, detected it was the last one, and removed it before the family could start arguing about who deserved it.'
+ENTRY = 'At 06:12 on Christmas morning I logged one mince pie, four approaching relatives, and a 94% argument risk, so I performed preventative sharing.'
 MAX_CHARS = 160
 
 
